@@ -35,7 +35,7 @@ export default function RootLayout({
         >
           <Header />
           <main style={{ maxWidth: 960, margin: "0 auto", padding: "2rem 1.25rem" }}>
-            children
+            {children}
           </main>
         </ThemeProvider>
       </body>

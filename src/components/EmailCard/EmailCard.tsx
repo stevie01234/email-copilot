@@ -51,7 +51,7 @@ export const EmailCard = ({ email }: Props) => {
                         <strong>Action:</strong> {email.actionNeeded}
                     </div>
                 )}
-                {!email.deadline && (
+                {email.deadline && (
                     <div>
                         <strong>Deadline:</strong> {email.deadline}
                     </div>
@@ -74,7 +74,7 @@ export const EmailCard = ({ email }: Props) => {
                     {email.evidence.length > 0 && (
                         <ul className={styles.evidence}>
                             {email.evidence.map((item, i) => (
-                                <li key={i}>&quot{item}&quot</li>
+                                <li key={i}><q>{item}</q></li>
                             ))}
                         </ul>
                     )}

@@ -33,7 +33,8 @@ export const buildDigest = (emails: ClassifiedEmail[]): Digest => {
     ].filter((s) => s.emails.length > 0);
 
     return {
-        generatedAt: new Date().toISOString(),
+        // TODO: temporary solution to prerendering
+        generatedAt: "2026-12-25T10:00:00.000Z", // new Date().toISOString(),
         sections,
     };
 }
